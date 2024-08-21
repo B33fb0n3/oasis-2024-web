@@ -11,6 +11,7 @@ export default function Loading() {
         justifyContent: "center",
         alignItems: "center",
         color: "white",
+        zIndex: 100000,
       }}
     >
       <h1>Loading...</h1>
