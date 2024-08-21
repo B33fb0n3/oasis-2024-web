@@ -12,7 +12,7 @@ export default function Home() {
   return (
     <main className={styles.scrollWrapper}>
       <main className={styles.page}>
-        {/* <Landing /> */}
+        <Landing />
         <LandingOverlay />
         <Countdown dateString="October 23, 2024 19:00:00" />
         <Grid />
